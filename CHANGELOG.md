@@ -14,6 +14,7 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Fixed
 - Fix `px.ecdf` drawing steps in the wrong direction when the data is on the y axis, and start every curve at zero (or at the total for `ecdfmode="complementary"`) [[#3407](https://github.com/plotly/plotly.py/pull/3407)], with thanks to @eisenlohr for the contribution!
+- Fix `px.imshow` to keep the datetime coordinates of an xarray `DataArray` unchanged [[#5957](https://github.com/plotly/plotly.py/issues/5957)]
 
 ## [7.3.0] - 2026-12-23
 
